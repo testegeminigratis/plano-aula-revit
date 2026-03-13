@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Plano de Curso do Aperfeiçoamento Profissional em Revit Architecture — 40 horas, 14 aulas. Autor: Professor Cleverson Leonardo dos Santos.">
+  <meta name="author" content="Professor Cleverson Leonardo dos Santos">
+  <title>Plano de Aula — Revit Architecture</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- Mobile Toggle -->
+<button class="mobile-toggle" id="mobileToggle" aria-label="Menu">☰</button>
+
+<!-- Overlay -->
+<div class="overlay" id="overlay"></div>
+
+<!-- ============ SIDEBAR ============ -->
+<aside class="sidebar" id="sidebar">
+  <div class="sidebar-header">
+    <div class="sidebar-logo">
+      <div class="sidebar-logo-icon">R</div>
+      <div>
+        <h2>Revit Architecture</h2>
+        <p>Aperfeiçoamento Profissional</p>
+      </div>
+    </div>
+    <div class="sidebar-badge">40 horas • 14 Aulas • MSEP</div>
+  </div>
+  <nav>
+    <a href="#inicio" class="active" data-section="inicio">🏠 <span>Início</span></a>
+    <a href="#informacoes" data-section="informacoes">📄 <span>Informações do Curso</span></a>
+    <a href="#capacidades" data-section="capacidades">🎯 <span>Capacidades</span></a>
+    <a href="#situacao" data-section="situacao">💡 <span>Situação de Aprendizagem</span></a>
+    <a href="#cronograma" data-section="cronograma">📅 <span>Cronograma / Programação</span></a>
+    <a href="#plano" data-section="plano">📖 <span>Plano de Aula Detalhado</span></a>
+    <a href="#caderno" data-section="caderno">📋 <span>Caderno de Tarefas</span></a>
+    <a href="#material" data-section="material">⬇️ <span>Material Didático Digital</span></a>
+    <a href="#professor" data-section="professor">👤 <span>Professor / Autor</span></a>
+    <a href="#projeto-final" data-section="projeto-final">⬇️ <span>Projeto Final do Curso</span></a>
+    <a href="#avaliacao" data-section="avaliacao">🎓 <span>Avaliação</span></a>
+    <a href="#recursos" data-section="recursos">👥 <span>Recursos e Referências</span></a>
+  </nav>
+</aside>
+
+<!-- ============ MAIN CONTENT ============ -->
+<main class="main-content">
+
+  <!-- ======== HERO ======== -->
+  <section id="inicio" class="hero">
+    <img src="https://mgx-backend-cdn.metadl.com/generate/images/1010394/2026-03-08/d5a287e9-9b78-4ae5-ab03-6c2b9f0cbcda.png" alt="Revit Architecture BIM">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <span class="badge badge-red" style="width:fit-content;margin-bottom:12px;">Formação Inicial e Continuada</span>
+      <h1>Plano de Aula<br><span>Revit Architecture</span></h1>
+      <p class="hero-desc">Aperfeiçoamento Profissional em desenho e edição de projetos de edificações em três dimensões, conforme metodologia SENAI de Educação Profissional (MSEP).</p>
+      <div class="hero-badges">
+        <div class="hero-badge">🕐 40 Horas</div>
+        <div class="hero-badge">📖 14 Aulas de 3h</div>
+        <div class="hero-badge">👥 Iniciantes</div>
+        <div class="hero-badge">🏆 Certificado</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======== INFORMAÇÕES DO CURSO ======== -->
+  <section id="informacoes" class="mb-10">
+    <div class="section-header">
+      <div class="section-icon section-icon-blue">📄</div>
+      <div>
+        <h2>Informações do Curso</h2>
+        <p>Dados gerais do Aperfeiçoamento Profissional</p>
+      </div>
+    </div>
+
+    <div class="grid-2 mb-6">
+      <div class="card">
+        <div class="card-content">
+          <div class="info-row"><span class="label">Modalidade:</span><span class="value">Formação profissional independente em modelagem BIM com Revit</span></div>
+          <div class="info-row"><span class="label">Curso:</span><span class="value">Aperfeiçoamento Profissional em Revit Architecture</span></div>
+          <div class="info-row"><span class="label">Área Tecnológica:</span><span class="value">Construção de Obras</span></div>
+          <div class="info-row"><span class="label">Carga Horária:</span><span class="value">40 horas</span></div>
+          <div class="info-row"><span class="label">Formato:</span><span class="value">14 aulas de 3 horas (última aula: 1h)</span></div>
+          <div class="info-row"><span class="label">Público-Alvo:</span><span class="value">Iniciantes com conhecimento básico de informática</span></div>
+        </div>
+      </div>
+      <div>
+        <img src="https://mgx-backend-cdn.metadl.com/generate/images/1010394/2026-03-08/6e4ba297-63fc-4dc7-bd5a-7254c807c119.png" alt="Sala de aula" class="img-cover mb-4">
+        <div class="card card-navy">
+          <div class="card-content">
+            <h3 style="font-weight:700;font-size:14px;margin-bottom:8px;">📋 Requisitos de Acesso</h3>
+            <ul class="list-none" style="color:#BFDBFE;font-size:14px;">
+              <li style="margin-bottom:6px;">• Ensino Fundamental concluído</li>
+              <li style="margin-bottom:6px;">• Idade mínima: 18 anos</li>
+              <li style="margin-bottom:6px;">• Conhecimentos de informática básica</li>
+              <li>• Conhecimentos de interpretação de projetos de edificações</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Objetivo -->
+    <div class="card card-border-left-red">
+      <div class="card-content">
+        <h3 style="font-weight:700;color:var(--navy);margin-bottom:8px;">🎯 Objetivo do Curso</h3>
+        <p class="text-sm" style="color:var(--gray-700);line-height:1.75;">
+          Desenvolver capacidades técnicas e socioemocionais relativas ao <strong>desenho e edição de projetos de edificações em três dimensões</strong>, por meio de software específico (Autodesk Revit), de acordo com normas e procedimentos técnicos, de qualidade, saúde e segurança, assim como a adoção de práticas sustentáveis.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======== CAPACIDADES ======== -->
+  <section id="capacidades" class="mb-10">
+    <div class="section-header">
+      <div class="section-icon section-icon-green">🎯</div>
+      <div>
+        <h2>Capacidades do Curso</h2>
+        <p>Competências técnicas e socioemocionais</p>
+      </div>
+    </div>
+
+    <div class="grid-2">
+      <!-- Técnicas -->
+      <div class="card">
+        <div class="card-header">
+          <div class="card-title">✅ Capacidades Técnicas</div>
+        </div>
+        <div class="card-content">
+          <ul class="list-none space-y-3">
+            <li class="box box-green rounded-lg"><p class="font-semibold text-sm" style="color:var(--green-800);">Desenhar planta baixa</p><p class="text-xs" style="color:var(--green-700);">Projetos de edificações por meio de software BIM</p><span class="badge badge-green" style="margin-top:4px;font-size:10px;">Aulas 3, 4, 9, 10</span></li>
+            <li class="box box-green rounded-lg"><p class="font-semibold text-sm" style="color:var(--green-800);">Desenhar em três dimensões</p><p class="text-xs" style="color:var(--green-700);">Projetos de edificações com modelagem 3D</p><span class="badge badge-green" style="margin-top:4px;font-size:10px;">Aulas 5, 6, 7, 8, 10</span></li>
+            <li class="box box-green rounded-lg"><p class="font-semibold text-sm" style="color:var(--green-800);">Desenhar projetos estruturais</p><p class="text-xs" style="color:var(--green-700);">Elementos estruturais em três dimensões</p><span class="badge badge-green" style="margin-top:4px;font-size:10px;">Aulas 7, 11</span></li>
+            <li class="box box-green rounded-lg"><p class="font-semibold text-sm" style="color:var(--green-800);">Edição de projetos</p><p class="text-xs" style="color:var(--green-700);">Uso de ferramentas do software para editar</p><span class="badge badge-green" style="margin-top:4px;font-size:10px;">Todas as aulas</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Socioemocionais -->
+      <div class="card">
+        <div class="card-header">
+          <div class="card-title">👁️ Capacidades Socioemocionais</div>
+        </div>
+        <div class="card-content">
+          <ul class="list-none space-y-3">
+            <li class="box box-blue rounded-lg"><div class="flex items-start gap-3"><span style="font-size:24px;">🛡️</span><div><p class="font-semibold text-sm" style="color:var(--blue-800);">Zelo pelo uso de equipamentos</p><p class="text-xs" style="color:var(--blue-700);margin-top:4px;">Demonstrar cuidado com instrumentos, ferramentas e materiais do laboratório</p></div></div></li>
+            <li class="box box-blue rounded-lg"><div class="flex items-start gap-3"><span style="font-size:24px;">🔍</span><div><p class="font-semibold text-sm" style="color:var(--blue-800);">Atenção a detalhes</p><p class="text-xs" style="color:var(--blue-700);margin-top:4px;">Precisão dimensional, conformidade com normas, acabamento do projeto</p></div></div></li>
+            <li class="box box-blue rounded-lg"><div class="flex items-start gap-3"><span style="font-size:24px;">🌐</span><div><p class="font-semibold text-sm" style="color:var(--blue-800);">Visão sistêmica</p><p class="text-xs" style="color:var(--blue-700);margin-top:4px;">Compreender a relação entre as partes do projeto e o todo, integração BIM</p></div></div></li>
+          </ul>
+
+          <div class="box box-gray rounded-lg mt-4">
+            <h4 class="font-semibold text-sm" style="color:var(--gray-800);margin-bottom:8px;">🎓 Perfil Profissional de Conclusão</h4>
+            <p class="text-xs" style="color:var(--gray-600);line-height:1.75;">Elaborar desenhos e realizar a edição de projetos de edificações em três dimensões, por meio de software específico, de acordo com normas e procedimentos técnicos, de qualidade, saúde e segurança, assim como a adoção de práticas sustentáveis.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======== SITUAÇÃO DE APRENDIZAGEM ======== -->
+  <section id="situacao" class="mb-10">
+    <div class="section-header">
+      <div class="section-icon section-icon-amber">💡</div>
+      <div>
+        <h2>Situação de Aprendizagem (SA)</h2>
+        <p>Conforme metodologia SENAI de Educação Profissional (MSEP)</p>
+      </div>
+    </div>
+
+    <!-- Contexto -->
+    <div class="card card-border-left-amber mb-6">
+      <div class="card-content">
+        <div class="grid-2">
+          <div>
+            <h3 class="font-bold" style="font-size:18px;color:var(--navy);margin-bottom:12px;">🏗️ Contexto da Situação de Aprendizagem</h3>
+            <p class="text-sm" style="color:var(--gray-700);line-height:1.75;margin-bottom:16px;">
+              Você foi contratado como desenhista técnico por um escritório de arquitetura chamado <strong>"Arq+ Projetos"</strong>. O escritório recebeu a demanda de um cliente que deseja construir uma <strong>residência unifamiliar térrea de 2 quartos</strong> em um terreno urbano de 10m x 25m. O cliente solicitou que todo o projeto fosse desenvolvido em <strong>tecnologia BIM (Building Information Modeling)</strong> utilizando o software <strong>Autodesk Revit</strong>.
+            </p>
+            <p class="text-sm" style="color:var(--gray-700);line-height:1.75;">
+              Sua missão é desenvolver o projeto completo da residência, desde a configuração inicial do arquivo até a geração das pranchas finais para impressão, seguindo normas técnicas e boas práticas de desenho arquitetônico.
+            </p>
+          </div>
+          <div>
+            <img src="https://mgx-backend-cdn.metadl.com/generate/images/1010394/2026-03-08/afa28c74-0e47-436f-bcb1-f94f2e5c3c3e.png" alt="Alunos colaborando" class="img-cover mb-4">
+            <div class="box box-amber rounded-lg">
+              <h4 class="font-semibold text-sm" style="color:var(--amber-800);margin-bottom:8px;">📋 Dados do Projeto:</h4>
+              <ul class="list-none text-sm" style="color:var(--amber-800);">
+                <li style="margin-bottom:4px;">• Terreno: 10,00m x 25,00m (250m²)</li>
+                <li style="margin-bottom:4px;">• Tipo: Residência unifamiliar térrea</li>
+                <li style="margin-bottom:4px;">• Programa: 2 quartos, 1 banheiro, sala, cozinha, lavanderia, garagem</li>
+                <li style="margin-bottom:4px;">• Área construída: ~70m² a 90m²</li>
+                <li style="margin-bottom:4px;">• Pé-direito: 2,80m</li>
+                <li style="margin-bottom:4px;">• Cobertura: Telhado com duas águas</li>
+                <li>• Normas: ABNT NBR 6492, NBR 16636</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Desafio -->
+    <div class="card card-gradient mb-6">
+      <div class="card-content">
+        <h3 class="font-bold" style="font-size:20px;margin-bottom:12px;">🎯 Desafio Proposto</h3>
+        <p class="text-sm" style="color:#BFDBFE;line-height:1.75;margin-bottom:16px;">
+          Ao longo das 14 aulas (40 horas), você deverá desenvolver progressivamente o projeto completo da residência no Revit, cumprindo as seguintes entregas parciais e a entrega final:
+        </p>
+        <div class="grid-4 delivery-cards">
+          <div class="delivery-card"><div class="flex items-center gap-2 mb-2">✏️ <div><p class="delivery-title">Entrega 1</p><p class="delivery-sub">Aulas 1-4</p></div></div><p class="delivery-desc">Planta baixa completa com paredes, portas, janelas e cotas</p></div>
+          <div class="delivery-card"><div class="flex items-center gap-2 mb-2">🏢 <div><p class="delivery-title">Entrega 2</p><p class="delivery-sub">Aulas 5-8</p></div></div><p class="delivery-desc">Modelo 3D com pisos, forros, telhado e escada (se aplicável)</p></div>
+          <div class="delivery-card"><div class="flex items-center gap-2 mb-2">📐 <div><p class="delivery-title">Entrega 3</p><p class="delivery-sub">Aulas 9-11</p></div></div><p class="delivery-desc">Cortes, fachadas, elementos estruturais e detalhamentos</p></div>
+          <div class="delivery-card"><div class="flex items-center gap-2 mb-2">📄 <div><p class="delivery-title">Entrega Final</p><p class="delivery-sub">Aulas 12-14</p></div></div><p class="delivery-desc">Pranchas formatadas, renderização e apresentação do projeto</p></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Capacidades Mobilizadas -->
+    <div class="card mb-6">
+      <div class="card-header"><div class="card-title">✅ Capacidades Técnicas e Socioemocionais Mobilizadas na SA</div></div>
+      <div class="card-content">
+        <div class="grid-2">
+          <div>
+            <h4 class="font-semibold text-sm" style="color:var(--gray-800);margin-bottom:12px;">Capacidades Técnicas:</h4>
+            <ul class="list-none space-y-2">
+              <li class="flex items-start gap-2 text-sm" style="color:var(--gray-700);">✅ Desenhar planta baixa de projetos de edificações, por meio de software</li>
+              <li class="flex items-start gap-2 text-sm" style="color:var(--gray-700);">✅ Desenhar projetos de edificações em três dimensões, por meio de software</li>
+              <li class="flex items-start gap-2 text-sm" style="color:var(--gray-700);">✅ Desenhar projetos estruturais em três dimensões, por meio de software</li>
+              <li class="flex items-start gap-2 text-sm" style="color:var(--gray-700);">✅ Realizar a edição de projetos com o uso de ferramentas do software</li>
+            </ul>
+          </div>
+          <div>
+            <h4 class="font-semibold text-sm" style="color:var(--gray-800);margin-bottom:12px;">Capacidades Socioemocionais:</h4>
+            <ul class="list-none space-y-2">
+              <li class="flex items-start gap-2 text-sm" style="color:var(--gray-700);">👁️ Demonstrar zelo pelo uso de equipamentos, instrumentos, ferramentas e materiais</li>
+              <li class="flex items-start gap-2 text-sm" style="color:var(--gray-700);">👁️ Demonstrar atenção a detalhes</li>
+              <li class="flex items-start gap-2 text-sm" style="color:var(--gray-700);">👁️ Demonstrar visão sistêmica</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Critérios de Avaliação da SA -->
+    <div class="card card-border-left-green">
+      <div class="card-header"><div class="card-title">📊 Critérios de Avaliação da SA</div></div>
+      <div class="card-content">
+        <div style="overflow-x:auto;">
+          <table class="eval-table">
+            <thead><tr><th>Critério</th><th style="text-align:center;">Peso</th><th>Descrição</th></tr></thead>
+            <tbody>
+              <tr><td class="font-semibold">Planta Baixa</td><td style="text-align:center;"><span class="badge badge-blue">25%</span></td><td style="color:var(--gray-600);">Precisão dimensional, elementos completos (paredes, portas, janelas, cotas)</td></tr>
+              <tr><td class="font-semibold">Modelo 3D</td><td style="text-align:center;"><span class="badge badge-blue">25%</span></td><td style="color:var(--gray-600);">Volumetria correta, materiais aplicados, cobertura adequada</td></tr>
+              <tr><td class="font-semibold">Documentação</td><td style="text-align:center;"><span class="badge badge-blue">20%</span></td><td style="color:var(--gray-600);">Cortes, fachadas, tabelas de esquadrias, pranchas formatadas</td></tr>
+              <tr><td class="font-semibold">Normas Técnicas</td><td style="text-align:center;"><span class="badge badge-blue">15%</span></td><td style="color:var(--gray-600);">Conformidade com ABNT, escalas, legendas, carimbo</td></tr>
+              <tr><td class="font-semibold">Apresentação</td><td style="text-align:center;"><span class="badge badge-blue">15%</span></td><td style="color:var(--gray-600);">Organização, clareza, defesa oral do projeto, renderização</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======== CRONOGRAMA ======== -->
+  <section id="cronograma" class="mb-10">
+    <div class="section-header">
+      <div class="section-icon section-icon-blue">📅</div>
+      <div>
+        <h2>Cronograma / Programação</h2>
+        <p>Distribuição das 40 horas em 14 aulas</p>
+      </div>
+    </div>
+
+    <div class="flex flex-wrap gap-2 mb-6">
+      <span class="badge badge-phase-fundamentos">Fundamentos</span>
+      <span class="badge badge-phase-planta">Planta Baixa</span>
+      <span class="badge badge-phase-modelo">Modelo 3D</span>
+      <span class="badge badge-phase-documentacao">Documentação</span>
+      <span class="badge badge-phase-finalizacao">Finalização</span>
+      <span class="badge badge-phase-apresentacao">Apresentação</span>
+    </div>
+
+    <div class="space-y-3" id="scheduleList"></div>
+
+    <div class="card card-gray-bg mt-6">
+      <div class="card-content">
+        <div class="summary-bar">
+          <div class="summary-item"><p class="summary-value" style="color:var(--purple-600);">6h</p><p class="summary-label">Fundamentos</p></div>
+          <div class="summary-item"><p class="summary-value" style="color:var(--blue-600);">6h</p><p class="summary-label">Planta Baixa</p></div>
+          <div class="summary-item"><p class="summary-value" style="color:var(--green-600);">12h</p><p class="summary-label">Modelo 3D</p></div>
+          <div class="summary-item"><p class="summary-value" style="color:var(--orange-600);">9h</p><p class="summary-label">Documentação</p></div>
+          <div class="summary-item"><p class="summary-value" style="color:var(--pink-600);">7h</p><p class="summary-label">Finalização</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======== PLANO DE AULA DETALHADO ======== -->
+  <section id="plano" class="mb-10">
+    <div class="section-header">
+      <div class="section-icon section-icon-indigo">📖</div>
+      <div>
+        <h2>Plano de Aula Detalhado</h2>
+        <p>Clique em cada aula para expandir os detalhes</p>
+      </div>
+    </div>
+    <div class="space-y-3" id="planList"></div>
+  </section>
+
+  <!-- ======== CADERNO DE TAREFAS ======== -->
+  <section id="caderno" class="mb-10">
+    <div class="section-header">
+      <div class="section-icon section-icon-emerald">📋</div>
+      <div>
+        <h2>Caderno de Tarefas</h2>
+        <p>Passo a passo para os alunos — marque conforme concluir</p>
+      </div>
+    </div>
+    <div class="mb-6 rounded-xl overflow-hidden">
+      <img src="https://mgx-backend-cdn.metadl.com/generate/images/1010394/2026-03-08/12c793dd-2157-4c24-bcfe-6ed4f2a2baae.png" alt="Modelo 3D Revit" class="img-cover-sm">
+    </div>
+    <div class="space-y-3" id="taskList"></div>
+  </section>
+
+  <!-- ======== MATERIAL DIDÁTICO DIGITAL ======== -->
+  <section id="material" class="mb-10">
+    <div class="section-header">
+      <div class="section-icon section-icon-cyan">⬇️</div>
+      <div>
+        <h2>Material Didático Digital</h2>
+        <p>Recursos, apostila, biblioteca de famílias e guia de instalação do Revit</p>
+      </div>
+    </div>
+    <div id="materialContent"></div>
+  </section>
+
+  <!-- ======== PROFESSOR / AUTOR ======== -->
+  <section id="professor" class="mb-10">
+    <div class="card card-gradient-dark">
+      <div class="card-content" style="padding:24px;">
+        <div class="flex items-center gap-4" style="flex-wrap:wrap;justify-content:center;">
+          <div class="professor-avatar">👤</div>
+          <div style="text-align:center;">
+            <span class="badge badge-red" style="margin-bottom:8px;">Autor & Criador do Conteúdo</span>
+            <h3 style="font-size:20px;font-weight:700;color:white;">Professor Cleverson Leonardo dos Santos</h3>
+            <p style="color:#93C5FD;font-size:14px;margin-top:4px;">Presidente Prudente — SP</p>
+            <p style="color:#7DD3FC;font-size:12px;margin-top:2px;">Formação Inicial e Continuada</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======== PROJETO FINAL DO CURSO ======== -->
+  <section id="projeto-final" class="mb-10">
+    <div class="section-header">
+      <div class="section-icon section-icon-rose">📄</div>
+      <div>
+        <h2>Projeto Final do Curso</h2>
+        <p>Download do Projeto Final em Revit</p>
+      </div>
+    </div>
+
+    <div class="card card-border-left-rose">
+      <div class="card-content">
+        <p class="text-sm" style="color:var(--gray-700);line-height:1.75;margin-bottom:24px;">
+          Ao final do curso o aluno terá acesso ao projeto completo desenvolvido durante as aulas para estudo e prática.
+        </p>
+        <div class="box box-rose rounded-lg mb-4">
+          <div class="flex items-center gap-4" style="flex-wrap:wrap;">
+            <div style="width:64px;height:64px;background:var(--rose-100);border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:32px;flex-shrink:0;">📄</div>
+            <div style="flex:1;min-width:200px;">
+              <h3 class="font-bold" style="font-size:18px;color:var(--rose-800);margin-bottom:4px;">Projeto Final — Residência Unifamiliar</h3>
+              <div class="flex flex-wrap gap-2 mb-3">
+                <span class="badge badge-rose">Formato: Revit (.RVT)</span>
+                <span class="badge badge-gray">Autodesk Revit 2024+</span>
+              </div>
+              <a href="assets/downloads/" class="btn-download">🔗 Baixar Projeto Final (.RVT)</a>
+            </div>
+          </div>
+        </div>
+        <div class="box box-amber rounded-lg flex items-start gap-2">
+          <span style="color:var(--amber-500);flex-shrink:0;margin-top:2px;">👁️</span>
+          <p class="text-xs" style="color:var(--amber-700);"><strong>Observação:</strong> Este material é disponibilizado exclusivamente para fins educacionais. O arquivo contém o projeto completo da residência unifamiliar desenvolvido ao longo das 14 aulas do curso.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======== AVALIAÇÃO ======== -->
+  <section id="avaliacao" class="mb-10">
+    <div class="section-header">
+      <div class="section-icon section-icon-purple">🎓</div>
+      <div>
+        <h2>Avaliação</h2>
+        <p>Critérios e instrumentos avaliativos</p>
+      </div>
+    </div>
+
+    <div class="grid-2 mb-4">
+      <div class="card">
+        <div class="card-header"><div class="card-title">📊 Instrumentos de Avaliação</div></div>
+        <div class="card-content">
+          <ul class="list-none space-y-2">
+            <li class="flex items-center gap-2 text-sm" style="color:var(--gray-700);"><span class="check-icon-purple">✅</span> Observação direta durante as práticas</li>
+            <li class="flex items-center gap-2 text-sm" style="color:var(--gray-700);"><span class="check-icon-purple">✅</span> Entregas parciais (Entregas 1, 2 e 3)</li>
+            <li class="flex items-center gap-2 text-sm" style="color:var(--gray-700);"><span class="check-icon-purple">✅</span> Entrega final do projeto completo</li>
+            <li class="flex items-center gap-2 text-sm" style="color:var(--gray-700);"><span class="check-icon-purple">✅</span> Apresentação oral do projeto</li>
+            <li class="flex items-center gap-2 text-sm" style="color:var(--gray-700);"><span class="check-icon-purple">✅</span> Autoavaliação do aluno</li>
+            <li class="flex items-center gap-2 text-sm" style="color:var(--gray-700);"><span class="check-icon-purple">✅</span> Ficha de avaliação por competências</li>
+          </ul>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-header"><div class="card-title">📋 Entregas Avaliativas</div></div>
+        <div class="card-content">
+          <div class="space-y-3">
+            <div class="box box-purple rounded-lg flex items-center" style="justify-content:space-between;"><div><p class="font-semibold text-sm" style="color:var(--purple-800);">Entrega 1</p><p class="text-xs" style="color:var(--purple-600);">Aula 4 — Planta baixa completa</p></div><span class="badge badge-purple">25%</span></div>
+            <div class="box box-purple rounded-lg flex items-center" style="justify-content:space-between;"><div><p class="font-semibold text-sm" style="color:var(--purple-800);">Entrega 2</p><p class="text-xs" style="color:var(--purple-600);">Aula 8 — Modelo 3D completo</p></div><span class="badge badge-purple">25%</span></div>
+            <div class="box box-purple rounded-lg flex items-center" style="justify-content:space-between;"><div><p class="font-semibold text-sm" style="color:var(--purple-800);">Entrega 3</p><p class="text-xs" style="color:var(--purple-600);">Aula 11 — Documentação e estrutura</p></div><span class="badge badge-purple">20%</span></div>
+            <div class="box box-purple rounded-lg flex items-center" style="justify-content:space-between;"><div><p class="font-semibold text-sm" style="color:var(--purple-800);">Entrega Final</p><p class="text-xs" style="color:var(--purple-600);">Aula 14 — Projeto completo + apresentação</p></div><span class="badge badge-purple">30%</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card card-amber-bg">
+      <div class="card-content">
+        <p class="text-sm" style="color:var(--amber-800);"><strong>📌 Nota:</strong> O processo avaliativo é contínuo, formativo e tem função de orientação e apoio ao desenvolvimento do aluno. O aluno que concluir com aproveitamento receberá o <strong>Certificado de Conclusão de Revit Architecture</strong>.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======== RECURSOS E REFERÊNCIAS ======== -->
+  <section id="recursos" class="mb-10">
+    <div class="section-header">
+      <div class="section-icon section-icon-teal">👥</div>
+      <div>
+        <h2>Recursos e Referências</h2>
+        <p>Material de apoio e infraestrutura</p>
+      </div>
+    </div>
+
+    <div class="grid-3 mb-4">
+      <div class="card">
+        <div class="card-header"><div class="card-title" style="font-size:14px;">📖 Infraestrutura</div></div>
+        <div class="card-content">
+          <ul class="list-none text-sm" style="color:var(--gray-600);">
+            <li style="margin-bottom:6px;">• Laboratório de informática</li>
+            <li style="margin-bottom:6px;">• Computadores com Autodesk Revit 2024+</li>
+            <li style="margin-bottom:6px;">• Projetor multimídia</li>
+            <li style="margin-bottom:6px;">• Acesso à internet</li>
+            <li>• Impressora A3 (opcional)</li>
+          </ul>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-header"><div class="card-title" style="font-size:14px;">🖨️ Material Didático</div></div>
+        <div class="card-content">
+          <ul class="list-none text-sm" style="color:var(--gray-600);">
+            <li style="margin-bottom:6px;">• Apostila do curso (digital)</li>
+            <li style="margin-bottom:6px;">• Planta de referência (DWG)</li>
+            <li style="margin-bottom:6px;">• Biblioteca de famílias Revit</li>
+            <li style="margin-bottom:6px;">• Template de carimbo padrão</li>
+            <li>• Caderno de Tarefas (este documento)</li>
+          </ul>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-header"><div class="card-title" style="font-size:14px;">🔗 Referências Online</div></div>
+        <div class="card-content">
+          <ul class="list-none text-sm" style="color:var(--gray-600);">
+            <li style="margin-bottom:6px;">• <a href="https://www.autodesk.com/products/revit" target="_blank" rel="noopener noreferrer">Autodesk Revit (site oficial)</a></li>
+            <li style="margin-bottom:6px;">• <a href="https://knowledge.autodesk.com/support/revit" target="_blank" rel="noopener noreferrer">Autodesk Knowledge Base</a></li>
+            <li style="margin-bottom:6px;">• ABNT NBR 6492 — Representação de projetos</li>
+            <li style="margin-bottom:6px;">• ABNT NBR 16636 — Elaboração de projetos</li>
+            <li>• ABNT NBR 9077 — Saídas de emergência</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======== FOOTER ======== -->
+  <footer>
+    <p class="text-sm" style="color:var(--gray-500);">Plano de Curso do Aperfeiçoamento Profissional — Revit Architecture • 2026</p>
+    <div class="footer-legal">
+      <p class="text-xs font-semibold" style="color:var(--gray-600);text-transform:uppercase;letter-spacing:0.05em;margin-bottom:8px;">Material Didático Particular</p>
+      <p class="text-xs" style="color:var(--gray-500);line-height:1.75;">Este material foi desenvolvido para fins educacionais e de estudo. Não é permitido comercializar, distribuir ou reproduzir este conteúdo sem a devida autorização do autor.</p>
+      <p class="text-xs" style="color:var(--gray-500);margin-top:12px;font-weight:500;">Autor:</p>
+      <p class="text-sm font-semibold" style="color:var(--gray-700);">Professor Cleverson Leonardo dos Santos</p>
+    </div>
+    <p class="text-xs" style="color:var(--gray-400);margin-top:16px;">© 2026 Cleverson Leonardo dos Santos</p>
+    <p class="text-xs" style="color:var(--gray-400);">Todos os direitos intelectuais reservados.</p>
+  </footer>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
